@@ -111,11 +111,11 @@ export default function Home() {
           <div className="flex flex-col md:flex-row justify-items-right gap-8 mb-8 text-stone-950">
             <div className="md:w-1/2 justify-items-center">
               <div className="mobile_display md:w-1/2 justify-items-stretch">
-                <div className="bg-stone-50 rounded-xl shadow-md overflow-hidden max-w-120 h-60">
+                <div className="bg-stone-50 rounded-full shadow-lg overflow-hidden w-60 h-60 mx-auto">
                   <img
                     src={assetPath("/img_0002.png")}
                     alt="Eduard Delgado"
-                    className="w-full object-cover object-top"
+                    className="w-full h-full object-cover object-center"
                   />
                 </div>
               </div>
@@ -145,11 +145,11 @@ export default function Home() {
             </div>
 
             <div className="responsive_display md:w-1/2 justify-items-stretch">
-              <div className="bg-stone-50 rounded-xl shadow-md overflow-hidden max-w-120 h-100">
+              <div className="bg-stone-50 rounded-full shadow-lg overflow-hidden w-96 h-96 mx-auto">
                 <img
                   src={assetPath("/img_0002.png")}
                   alt="Eduard Delgado"
-                  className="w-full object-cover object-top"
+                  className="w-full h-full object-cover object-center"
                 />
               </div>
             </div>

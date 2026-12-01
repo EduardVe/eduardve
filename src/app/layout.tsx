@@ -7,7 +7,10 @@ export const metadata: Metadata = {
   description:
     "Portafolio de Eduard Delgado, Full Stack Developer especializado en soluciones limpias y escalables.",
   icons: {
-    icon: assetPath("/favicon.ico"),
+    icon: [
+      { url: assetPath("/icon.svg"), type: "image/svg+xml" },
+      { url: assetPath("/favicon.ico"), sizes: "32x32" },
+    ],
   },
 };
 

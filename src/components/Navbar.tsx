@@ -30,19 +30,29 @@ export default function Navbar() {
             : "bg-blue-950/85 shadow-lg shadow-blue-950/25"
         }`}
       >
-        <button
-          type="button"
-          onClick={() => scrollToSection("start")}
+        <a
+          href="https://www.linkedin.com/in/eduard-delgado-9a8878156/"
+          target="_blank"
+          rel="noopener noreferrer"
           className="flex items-center gap-2.5 p-0.5 sm:pl-1 sm:pr-2 sm:py-1 rounded-full hover:bg-white/10 transition-colors duration-200 cursor-pointer group shrink-0"
-          aria-label="Ir al inicio"
+          aria-label="Perfil de LinkedIn de Eduard Delgado"
         >
-          <span className="w-7 h-7 sm:w-8 sm:h-8 rounded-full bg-sky-500 text-blue-950 font-extrabold text-[11px] sm:text-xs flex items-center justify-center shadow-sm group-hover:bg-sky-400 transition-colors">
-            ED
+          <span className="w-7 h-7 sm:w-8 sm:h-8 rounded-full overflow-hidden flex items-center justify-center shadow-sm">
+            <svg
+              className="w-full h-full text-sky-500 group-hover:text-sky-400 transition-colors"
+              viewBox="0 0 24 24"
+              aria-hidden="true"
+            >
+              <circle cx="12" cy="12" r="12" fill="currentColor" />
+              <g fill="#172554" transform="translate(12, 12) scale(1.12) translate(-11.85, -11.75)">
+                <path d="M18.5 18.31h-2.75v-4.93c0-.77-.62-1.4-1.4-1.4a1.4 1.4 0 0 0-1.39 1.4v4.93h-2.79v-8.37h2.79v1.11c.44-.78 1.43-1.3 2.28-1.3a3.26 3.26 0 0 1 3.26 3.26v5.3ZM6.88 8.56a1.69 1.69 0 1 1 0-3.38 1.69 1.69 0 0 1 0 3.38Zm1.39 9.75H5.5v-8.37h2.77v8.37Z" />
+              </g>
+            </svg>
           </span>
           <span className="hidden sm:inline text-white font-semibold tracking-tight text-sm group-hover:text-sky-400 transition-colors">
             Eduard Delgado
           </span>
-        </button>
+        </a>
 
         <div className="flex items-center gap-0.5 sm:gap-2">
           <button

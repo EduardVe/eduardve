@@ -46,6 +46,7 @@ const PROJECTS: ProjectCardProps[] = [
     ],
     description:
       "Sitio web capaz de atraer a nuevos clientes y que cuenta con un buen diseño y estilo minimalista.",
+    technologies: ["HTML5", "Tailwind CSS", "JavaScript", "Diseño Responsivo"],
   },
   {
     title: "Dynamic Vision",
@@ -68,6 +69,7 @@ const PROJECTS: ProjectCardProps[] = [
     ],
     description:
       "Sistema RIS/HIS PACS que permite la gestión de pacientes, citas y agendas médicas, con el fin de optimizar las operaciones diarias de centros medicos",
+    technologies: ["Angular", "Java", "Spring Boot", "SQL"],
   },
   {
     title: "Agmen Security Supply Chain",
@@ -81,6 +83,7 @@ const PROJECTS: ProjectCardProps[] = [
     ],
     description:
       "Sistema de Planificación de Recursos Empresariales (ERP) para empresa de seguridad, construido utilizando Angular y Angular Material. La aplicación fue diseñada para optimizar la gestión de la empresa, abarcando desde la administración de nómina hasta el seguimiento detallado de estadísticas de procesos internos.",
+    technologies: ["Angular", "Angular Material", "TypeScript", "SQL"],
   },
   {
     title: "Backoffice Digital",
@@ -98,6 +101,7 @@ const PROJECTS: ProjectCardProps[] = [
     ],
     description:
       "La arquitectura de la aplicación se basó en un frontend ágil y dinámico construido con Angular, que permitió crear una interfaz de usuario intuitiva y de alto rendimiento. Por otro lado, Spring Boot se utilizó para desarrollar un backend seguro y eficiente. El objetivo principal fue optimizar y automatizar los procesos internos de la institución, mejorando la eficiencia operativa y reduciendo los tiempos de respuesta.",
+    technologies: ["Angular", "Spring Boot", "Java", "SQL"],
   },
 ];
 
